@@ -13,8 +13,6 @@ Class tersebut memiliki dua bagian utama:
 
 Dengan inheritance, `MahasiswaAktif` dapat menggunakan data dan method yang disediakan oleh class `Mahasiswa`, sekaligus memberikan implementasi status khusus untuk mahasiswa aktif.
 
-> **Catatan:** `MahasiswaAktif.java` membutuhkan class induk `Mahasiswa.java` agar dapat dikompilasi. Sesuai instruksi aktivitas, repository ini hanya mengumpulkan satu file aktivitas Java beserta README.
-
 ## Apa Itu Git?
 
 Git adalah sistem version control terdistribusi yang digunakan untuk mencatat dan mengelola perubahan pada file proyek. Dengan Git, pengembang dapat melihat riwayat perubahan, kembali ke versi sebelumnya, serta mengembangkan fitur melalui branch.
