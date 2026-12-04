@@ -22,16 +22,3 @@ Git adalah sistem version control terdistribusi yang digunakan untuk mencatat da
 ## Manfaat Git dalam Kerja Sama Tim
 
 Git membantu kerja sama tim karena setiap anggota dapat mengerjakan bagian proyek masing-masing, menyimpan perubahan, dan menggabungkan pekerjaan ke branch utama. Riwayat commit membantu tim mengetahui siapa yang mengubah file dan apa saja perubahan yang dilakukan. Repository online seperti GitHub juga memudahkan anggota tim untuk berbagi kode, melakukan review, dan menjaga agar pekerjaan tetap terorganisasi.
-
-## Perintah Git yang Digunakan
-
-```bash
-git init
-git add README.md MahasiswaAktif.java
-git commit -m "Menambahkan aktivitas MahasiswaAktif dan README"
-git branch -M main
-git remote add origin https://github.com/USERNAME/NAMA-REPOSITORY.git
-git push -u origin main
-```
-
-Ganti `USERNAME` dan `NAMA-REPOSITORY` dengan username GitHub serta nama repository yang dibuat.
